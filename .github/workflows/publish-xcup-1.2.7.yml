@@ -1,0 +1,24 @@
+name: Publish Xcup Android 1.2.7
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-xcup-1.2.7.yml
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - name: Verify and publish the distribution APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          curl --fail --location --retry 3 --output Xcup.apk https://cdn.xswy.tech/app/apk/latest.apk
+          echo '3a711cdd02804ca7cf23c362143ff492f554aa6ead3591b8b2cae5573dec2f00  Xcup.apk' | sha256sum --check
+          gh release create v1.2.7 Xcup.apk --target 1d0d238202540395f769392ff5a3e086b4a40cc8 --title 'Xcup Android 1.2.7' --notes 'Android 8.0+ · versionCode 127
+
+          SHA-256 (Xcup.apk): 3a711cdd02804ca7cf23c362143ff492f554aa6ead3591b8b2cae5573dec2f00'
