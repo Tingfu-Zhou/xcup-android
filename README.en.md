@@ -10,6 +10,8 @@ This started as a personal project. As similar video-interaction features have b
 
 > This project deals with recognizing adult content and is intended for adults only. Use it in compliance with local laws, content licensing, privacy requirements and the rules of any third-party platforms involved.
 
+**[Download Xcup for Android (APK)](https://github.com/Tingfu-Zhou/xcup-android/releases/latest/download/Xcup.apk)** · Requires Android 8.0 or later.
+
 ## Features
 
 - Local video analysis: import a video through the system file picker; the picture and audio are analyzed in sync with playback.

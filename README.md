@@ -10,6 +10,8 @@ Xcup Android 会从本地视频或屏幕共享中提取画面与音频，在设�
 
 > 本项目涉及成人内容识别场景，仅面向成年人。请在遵守当地法律、内容授权、隐私保护和第三方平台规则的前提下使用。
 
+**[下载 Xcup Android 安装包（APK）](https://github.com/Tingfu-Zhou/xcup-android/releases/latest/download/Xcup.apk)** · 适用于 Android 8.0 及以上版本。
+
 ## 功能概览
 
 - 本地视频分析：从系统文件选择器导入视频，播放过程中同步分析画面与音频。
